@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: todo-config
+  namespace: todo-app
+data:
+  DB_HOST: "devops-project-db.cv8mcyiu8o4w.eu-central-1.rds.amazonaws.com"
+  DB_NAME: "tododb"
+  DB_USER: "dbadmin"
